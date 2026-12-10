@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./hero-banner.png" width="100%" alt="Muthukkumaran B, applied AI engineer. I build ML systems you can verify, and the backends that run them."/>
+<img src="./hero-banner-v2.png" width="100%" alt="Muthukkumaran B, applied AI engineer. I build ML systems you can verify, and the backends that run them."/>
 
 **[Portfolio](https://muthukkumaranb.is-a.dev)** &nbsp;·&nbsp; [Résumé](https://muthukkumaranb.is-a.dev/Muthukkumaran_B_Resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/muthukkumaranb/) &nbsp;·&nbsp; [Email](mailto:mailtomuthukkumaranb@gmail.com)
 
